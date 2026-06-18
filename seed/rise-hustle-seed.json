@@ -1,0 +1,4397 @@
+[
+  {
+    "title": "Affiliate Marketing Launch System",
+    "slug": "affiliate-marketing-launch-system",
+    "outcome": "Build a compliant affiliate funnel that connects demand, trust, traffic, email, and offer tracking.",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 1,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 4,
+    "modules": [
+      {
+        "title": "Niche Selection & Compliance Guardrails",
+        "slug": "niche-selection-and-compliance-guardrails",
+        "mission": "Protect the product, reader, platform, and buyer by making rules visible before execution.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once niche selection & compliance guardrails is documented, move into offer selection & partner evaluation so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 5,
+        "worksheet": {
+          "title": "Niche Selection & Compliance Guardrails Template",
+          "fields": [
+            {
+              "label": "Claim / rule",
+              "placeholder": "Document the claim, rule, or boundary",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Evidence required",
+              "placeholder": "List proof, source, or documentation needed",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Disclosure needed",
+              "placeholder": "Add disclosure, consent, or policy language",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Review date",
+              "placeholder": "Select the review date",
+              "field_type": "date",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Offer Selection & Partner Evaluation",
+        "slug": "offer-selection-and-partner-evaluation",
+        "mission": "Convert value into a clear buying decision without overpromising or confusing the customer.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once offer selection & partner evaluation is documented, move into 0-to-$1k funnel architecture so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 6,
+        "worksheet": {
+          "title": "Offer Selection & Partner Evaluation Template",
+          "fields": [
+            {
+              "label": "Tier / Offer",
+              "placeholder": "Name the offer or tier",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Core deliverables",
+              "placeholder": "List the deliverables included",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Buyer outcome",
+              "placeholder": "State the buyer-facing outcome",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Price / range",
+              "placeholder": "Add the price or range",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Boundary or risk note",
+              "placeholder": "Document boundaries, exclusions, or risk notes",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "0-to-$1k Funnel Architecture",
+        "slug": "0-to-dollar-1k-funnel-architecture",
+        "mission": "Build the 0-to-$1k funnel architecture layer of the affiliate marketing launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once 0-to-$1k funnel architecture is documented, move into seo content engine so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 7,
+        "worksheet": {
+          "title": "0-to-$1k Funnel Architecture Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "SEO Content Engine",
+        "slug": "seo-content-engine",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once seo content engine is documented, move into paid-traffic system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 8,
+        "worksheet": {
+          "title": "SEO Content Engine Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Paid-Traffic System",
+        "slug": "paid-traffic-system",
+        "mission": "Build the paid-traffic system layer of the affiliate marketing launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once paid-traffic system is documented, move into ai-driven content funnel so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 9,
+        "worksheet": {
+          "title": "Paid-Traffic System Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "AI-Driven Content Funnel",
+        "slug": "ai-driven-content-funnel",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once ai-driven content funnel is documented, move into email & retargeting strategy so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 6,
+        "source_page": 10,
+        "worksheet": {
+          "title": "AI-Driven Content Funnel Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Email & Retargeting Strategy",
+        "slug": "email-and-retargeting-strategy",
+        "mission": "Build the email & retargeting strategy layer of the affiliate marketing launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once email & retargeting strategy is documented, move into tracking, compliance, and scaling rules so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 7,
+        "source_page": 11,
+        "worksheet": {
+          "title": "Email & Retargeting Strategy Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Tracking, Compliance, and Scaling Rules",
+        "slug": "tracking-compliance-and-scaling-rules",
+        "mission": "Protect the product, reader, platform, and buyer by making rules visible before execution.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 8,
+        "source_page": 12,
+        "worksheet": {
+          "title": "Tracking, Compliance, and Scaling Rules Template",
+          "fields": [
+            {
+              "label": "Claim / rule",
+              "placeholder": "Document the claim, rule, or boundary",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Evidence required",
+              "placeholder": "List proof, source, or documentation needed",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Disclosure needed",
+              "placeholder": "Add disclosure, consent, or policy language",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Review date",
+              "placeholder": "Select the review date",
+              "field_type": "date",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Digital Product Creation OS",
+    "slug": "digital-product-creation-os",
+    "outcome": "Validate, build, package, launch, and upgrade digital products through one repeatable operating system.",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 2,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 13,
+    "modules": [
+      {
+        "title": "Validate Before You Create",
+        "slug": "validate-before-you-create",
+        "mission": "Build the validate before you create layer of the digital product creation os with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once validate before you create is documented, move into the 6-step product-creation workflow so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 14,
+        "worksheet": {
+          "title": "Validate Before You Create Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "The 6-Step Product-Creation Workflow",
+        "slug": "the-6-step-product-creation-workflow",
+        "mission": "Build the the 6-step product-creation workflow layer of the digital product creation os with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once the 6-step product-creation workflow is documented, move into product-type matrix so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 15,
+        "worksheet": {
+          "title": "The 6-Step Product-Creation Workflow Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Product-Type Matrix",
+        "slug": "product-type-matrix",
+        "mission": "Build the product-type matrix layer of the digital product creation os with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once product-type matrix is documented, move into packaging, pricing, and scarcity so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 16,
+        "worksheet": {
+          "title": "Product-Type Matrix Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Packaging, Pricing, and Scarcity",
+        "slug": "packaging-pricing-and-scarcity",
+        "mission": "Convert value into a clear buying decision without overpromising or confusing the customer.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once packaging, pricing, and scarcity is documented, move into version control & upgrades so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 17,
+        "worksheet": {
+          "title": "Packaging, Pricing, and Scarcity Template",
+          "fields": [
+            {
+              "label": "Tier / Offer",
+              "placeholder": "Name the offer or tier",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Core deliverables",
+              "placeholder": "List the deliverables included",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Buyer outcome",
+              "placeholder": "State the buyer-facing outcome",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Price / range",
+              "placeholder": "Add the price or range",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Boundary or risk note",
+              "placeholder": "Document boundaries, exclusions, or risk notes",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Version Control & Upgrades",
+        "slug": "version-control-and-upgrades",
+        "mission": "Build the version control & upgrades layer of the digital product creation os with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 5,
+        "source_page": 18,
+        "worksheet": {
+          "title": "Version Control & Upgrades Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "AI Lead Generation Agency Operating System",
+    "slug": "ai-lead-generation-agency-operating-system",
+    "outcome": "Package AI-assisted lead generation into a measurable client service with clean onboarding, delivery, reporting,",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 3,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 19,
+    "modules": [
+      {
+        "title": "Agency Positioning & Offer Stack",
+        "slug": "agency-positioning-and-offer-stack",
+        "mission": "Convert value into a clear buying decision without overpromising or confusing the customer.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once agency positioning & offer stack is documented, move into client onboarding & intake system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 20,
+        "worksheet": {
+          "title": "Agency Positioning & Offer Stack Template",
+          "fields": [
+            {
+              "label": "Tier / Offer",
+              "placeholder": "Name the offer or tier",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Core deliverables",
+              "placeholder": "List the deliverables included",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Buyer outcome",
+              "placeholder": "State the buyer-facing outcome",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Price / range",
+              "placeholder": "Add the price or range",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Boundary or risk note",
+              "placeholder": "Document boundaries, exclusions, or risk notes",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Client Onboarding & Intake System",
+        "slug": "client-onboarding-and-intake-system",
+        "mission": "Start every engagement with clear inputs, expectations, access, and boundaries.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once client onboarding & intake system is documented, move into ai-driven outbound engine so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 21,
+        "worksheet": {
+          "title": "Client Onboarding & Intake System Template",
+          "fields": [
+            {
+              "label": "Client / project",
+              "placeholder": "Name the client or project",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Inputs received",
+              "placeholder": "List inputs already received",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Access needed",
+              "placeholder": "List access still needed",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision owner",
+              "placeholder": "Who owns the decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Open loop",
+              "placeholder": "Document unresolved items",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "AI-Driven Outbound Engine",
+        "slug": "ai-driven-outbound-engine",
+        "mission": "Build the ai-driven outbound engine layer of the ai lead generation agency operating system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once ai-driven outbound engine is documented, move into content-driven lead-gen funnel so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 22,
+        "worksheet": {
+          "title": "AI-Driven Outbound Engine Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Content-Driven Lead-Gen Funnel",
+        "slug": "content-driven-lead-gen-funnel",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once content-driven lead-gen funnel is documented, move into delivery cadence & reporting dashboard so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 23,
+        "worksheet": {
+          "title": "Content-Driven Lead-Gen Funnel Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Delivery Cadence & Reporting Dashboard",
+        "slug": "delivery-cadence-and-reporting-dashboard",
+        "mission": "Make performance visible so decisions come from evidence instead of assumption.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once delivery cadence & reporting dashboard is documented, move into compliance & brand guardrails so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 24,
+        "worksheet": {
+          "title": "Delivery Cadence & Reporting Dashboard Template",
+          "fields": [
+            {
+              "label": "Metric",
+              "placeholder": "Name the metric",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Formula",
+              "placeholder": "Document the formula or method",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Target",
+              "placeholder": "Add the target",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Current result",
+              "placeholder": "Add the current result",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Next action",
+              "placeholder": "Document the next action",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Compliance & Brand Guardrails",
+        "slug": "compliance-and-brand-guardrails",
+        "mission": "Protect the product, reader, platform, and buyer by making rules visible before execution.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 6,
+        "source_page": 25,
+        "worksheet": {
+          "title": "Compliance & Brand Guardrails Template",
+          "fields": [
+            {
+              "label": "Claim / rule",
+              "placeholder": "Document the claim, rule, or boundary",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Evidence required",
+              "placeholder": "List proof, source, or documentation needed",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Disclosure needed",
+              "placeholder": "Add disclosure, consent, or policy language",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Review date",
+              "placeholder": "Select the review date",
+              "field_type": "date",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Faceless Content Empire Blueprint",
+    "slug": "faceless-content-empire-blueprint",
+    "outcome": "Run faceless short-form content as a system: positioning, ideas, scripts, publishing, AI assistance, and",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 4,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 26,
+    "modules": [
+      {
+        "title": "Channel & Positioning System",
+        "slug": "channel-and-positioning-system",
+        "mission": "Build the channel & positioning system layer of the faceless content empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once channel & positioning system is documented, move into niche & authority architecture so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 27,
+        "worksheet": {
+          "title": "Channel & Positioning System Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Niche & Authority Architecture",
+        "slug": "niche-and-authority-architecture",
+        "mission": "Build the niche & authority architecture layer of the faceless content empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once niche & authority architecture is documented, move into hook & idea bank framework so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 28,
+        "worksheet": {
+          "title": "Niche & Authority Architecture Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Hook & Idea Bank Framework",
+        "slug": "hook-and-idea-bank-framework",
+        "mission": "Build the hook & idea bank framework layer of the faceless content empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once hook & idea bank framework is documented, move into scripting & production engine so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 29,
+        "worksheet": {
+          "title": "Hook & Idea Bank Framework Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Scripting & Production Engine",
+        "slug": "scripting-and-production-engine",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once scripting & production engine is documented, move into publishing & scheduling cadence so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 30,
+        "worksheet": {
+          "title": "Scripting & Production Engine Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Publishing & Scheduling Cadence",
+        "slug": "publishing-and-scheduling-cadence",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once publishing & scheduling cadence is documented, move into ai-assisted content engine so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 31,
+        "worksheet": {
+          "title": "Publishing & Scheduling Cadence Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "AI-Assisted Content Engine",
+        "slug": "ai-assisted-content-engine",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once ai-assisted content engine is documented, move into monetization & funnel design so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 6,
+        "source_page": 32,
+        "worksheet": {
+          "title": "AI-Assisted Content Engine Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Monetization & Funnel Design",
+        "slug": "monetization-and-funnel-design",
+        "mission": "Build the monetization & funnel design layer of the faceless content empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 7,
+        "source_page": 33,
+        "worksheet": {
+          "title": "Monetization & Funnel Design Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Ghostwriting Business Launch System",
+    "slug": "ghostwriting-business-launch-system",
+    "outcome": "Turn writing skill into a premium service with offers, intake, voice architecture, workflow, pricing, portfolio, and",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 5,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 34,
+    "modules": [
+      {
+        "title": "Positioning & Offer Stack",
+        "slug": "positioning-and-offer-stack",
+        "mission": "Convert value into a clear buying decision without overpromising or confusing the customer.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once positioning & offer stack is documented, move into client onboarding & intake so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 35,
+        "worksheet": {
+          "title": "Positioning & Offer Stack Template",
+          "fields": [
+            {
+              "label": "Tier / Offer",
+              "placeholder": "Name the offer or tier",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Core deliverables",
+              "placeholder": "List the deliverables included",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Buyer outcome",
+              "placeholder": "State the buyer-facing outcome",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Price / range",
+              "placeholder": "Add the price or range",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Boundary or risk note",
+              "placeholder": "Document boundaries, exclusions, or risk notes",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Client Onboarding & Intake",
+        "slug": "client-onboarding-and-intake",
+        "mission": "Start every engagement with clear inputs, expectations, access, and boundaries.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once client onboarding & intake is documented, move into voice & style architecture so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 36,
+        "worksheet": {
+          "title": "Client Onboarding & Intake Template",
+          "fields": [
+            {
+              "label": "Client / project",
+              "placeholder": "Name the client or project",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Inputs received",
+              "placeholder": "List inputs already received",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Access needed",
+              "placeholder": "List access still needed",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision owner",
+              "placeholder": "Who owns the decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Open loop",
+              "placeholder": "Document unresolved items",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Voice & Style Architecture",
+        "slug": "voice-and-style-architecture",
+        "mission": "Build the voice & style architecture layer of the ghostwriting business launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once voice & style architecture is documented, move into the ghostwriting workflow so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 37,
+        "worksheet": {
+          "title": "Voice & Style Architecture Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "The Ghostwriting Workflow",
+        "slug": "the-ghostwriting-workflow",
+        "mission": "Build the the ghostwriting workflow layer of the ghostwriting business launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once the ghostwriting workflow is documented, move into pricing, packages & contracts so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 38,
+        "worksheet": {
+          "title": "The Ghostwriting Workflow Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Pricing, Packages & Contracts",
+        "slug": "pricing-packages-and-contracts",
+        "mission": "Convert value into a clear buying decision without overpromising or confusing the customer.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once pricing, packages & contracts is documented, move into portfolio & samples system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 39,
+        "worksheet": {
+          "title": "Pricing, Packages & Contracts Template",
+          "fields": [
+            {
+              "label": "Tier / Offer",
+              "placeholder": "Name the offer or tier",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Core deliverables",
+              "placeholder": "List the deliverables included",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Buyer outcome",
+              "placeholder": "State the buyer-facing outcome",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Price / range",
+              "placeholder": "Add the price or range",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Boundary or risk note",
+              "placeholder": "Document boundaries, exclusions, or risk notes",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Portfolio & Samples System",
+        "slug": "portfolio-and-samples-system",
+        "mission": "Build the portfolio & samples system layer of the ghostwriting business launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once portfolio & samples system is documented, move into scaling into a team so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 6,
+        "source_page": 40,
+        "worksheet": {
+          "title": "Portfolio & Samples System Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Scaling into a Team",
+        "slug": "scaling-into-a-team",
+        "mission": "Build the scaling into a team layer of the ghostwriting business launch system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 7,
+        "source_page": 41,
+        "worksheet": {
+          "title": "Scaling into a Team Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Credit Repair Master Toolkit",
+    "slug": "credit-repair-master-toolkit",
+    "outcome": "Convert credit-repair education into a compliant toolkit with dispute workflows, language rules, templates, and",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 6,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 42,
+    "modules": [
+      {
+        "title": "Legal Boundaries & Disclaimers",
+        "slug": "legal-boundaries-and-disclaimers",
+        "mission": "Protect the product, reader, platform, and buyer by making rules visible before execution.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once legal boundaries & disclaimers is documented, move into credit report fundamentals so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 43,
+        "worksheet": {
+          "title": "Legal Boundaries & Disclaimers Template",
+          "fields": [
+            {
+              "label": "Claim / rule",
+              "placeholder": "Document the claim, rule, or boundary",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Evidence required",
+              "placeholder": "List proof, source, or documentation needed",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Disclosure needed",
+              "placeholder": "Add disclosure, consent, or policy language",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Review date",
+              "placeholder": "Select the review date",
+              "field_type": "date",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Credit Report Fundamentals",
+        "slug": "credit-report-fundamentals",
+        "mission": "Make performance visible so decisions come from evidence instead of assumption.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once credit report fundamentals is documented, move into dispute workflow so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 44,
+        "worksheet": {
+          "title": "Credit Report Fundamentals Template",
+          "fields": [
+            {
+              "label": "Metric",
+              "placeholder": "Name the metric",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Formula",
+              "placeholder": "Document the formula or method",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Target",
+              "placeholder": "Add the target",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Current result",
+              "placeholder": "Add the current result",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Next action",
+              "placeholder": "Document the next action",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Dispute Workflow",
+        "slug": "dispute-workflow",
+        "mission": "Build the dispute workflow layer of the credit repair master toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once dispute workflow is documented, move into letter template system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 45,
+        "worksheet": {
+          "title": "Dispute Workflow Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Letter Template System",
+        "slug": "letter-template-system",
+        "mission": "Build the letter template system layer of the credit repair master toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once letter template system is documented, move into product packaging rules so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 46,
+        "worksheet": {
+          "title": "Letter Template System Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Product Packaging Rules",
+        "slug": "product-packaging-rules",
+        "mission": "Build the product packaging rules layer of the credit repair master toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once product packaging rules is documented, move into compliant marketing language so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 47,
+        "worksheet": {
+          "title": "Product Packaging Rules Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Compliant Marketing Language",
+        "slug": "compliant-marketing-language",
+        "mission": "Build the compliant marketing language layer of the credit repair master toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 6,
+        "source_page": 48,
+        "worksheet": {
+          "title": "Compliant Marketing Language Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "KDP Publishing Empire Blueprint",
+    "slug": "kdp-publishing-empire-blueprint",
+    "outcome": "Build a quality-first publishing catalog with validated niches, professional interiors, series planning, ads,",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 7,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 49,
+    "modules": [
+      {
+        "title": "KDP Rules & Quality Standards",
+        "slug": "kdp-rules-and-quality-standards",
+        "mission": "Build the kdp rules & quality standards layer of the kdp publishing empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once kdp rules & quality standards is documented, move into niche research & roadmap so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 50,
+        "worksheet": {
+          "title": "KDP Rules & Quality Standards Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Niche Research & Roadmap",
+        "slug": "niche-research-and-roadmap",
+        "mission": "Build the niche research & roadmap layer of the kdp publishing empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once niche research & roadmap is documented, move into title, cover & interior system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 51,
+        "worksheet": {
+          "title": "Niche Research & Roadmap Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Title, Cover & Interior System",
+        "slug": "title-cover-and-interior-system",
+        "mission": "Build the title, cover & interior system layer of the kdp publishing empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once title, cover & interior system is documented, move into versioning & publishing cadence so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 52,
+        "worksheet": {
+          "title": "Title, Cover & Interior System Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Versioning & Publishing Cadence",
+        "slug": "versioning-and-publishing-cadence",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once versioning & publishing cadence is documented, move into series strategy so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 53,
+        "worksheet": {
+          "title": "Versioning & Publishing Cadence Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Series Strategy",
+        "slug": "series-strategy",
+        "mission": "Build the series strategy layer of the kdp publishing empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once series strategy is documented, move into ads, seo & metadata so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 54,
+        "worksheet": {
+          "title": "Series Strategy Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Ads, SEO & Metadata",
+        "slug": "ads-seo-and-metadata",
+        "mission": "Build the ads, seo & metadata layer of the kdp publishing empire blueprint with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once ads, seo & metadata is documented, move into compliance & store hygiene so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 6,
+        "source_page": 55,
+        "worksheet": {
+          "title": "Ads, SEO & Metadata Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Compliance & Store Hygiene",
+        "slug": "compliance-and-store-hygiene",
+        "mission": "Protect the product, reader, platform, and buyer by making rules visible before execution.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 7,
+        "source_page": 56,
+        "worksheet": {
+          "title": "Compliance & Store Hygiene Template",
+          "fields": [
+            {
+              "label": "Claim / rule",
+              "placeholder": "Document the claim, rule, or boundary",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Evidence required",
+              "placeholder": "List proof, source, or documentation needed",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Disclosure needed",
+              "placeholder": "Add disclosure, consent, or policy language",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Review date",
+              "placeholder": "Select the review date",
+              "field_type": "date",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Prompt Engineering Master Library",
+    "slug": "prompt-engineering-master-library",
+    "outcome": "Create a prompt library that is easy to use, versioned, organized, trainable, and resistant to low-quality",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 8,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 57,
+    "modules": [
+      {
+        "title": "Skill Levels & Milestones",
+        "slug": "skill-levels-and-milestones",
+        "mission": "Build the skill levels & milestones layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once skill levels & milestones is documented, move into core prompt frameworks so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 58,
+        "worksheet": {
+          "title": "Skill Levels & Milestones Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Core Prompt Frameworks",
+        "slug": "core-prompt-frameworks",
+        "mission": "Build the core prompt frameworks layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once core prompt frameworks is documented, move into framework selector so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 59,
+        "worksheet": {
+          "title": "Core Prompt Frameworks Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Framework Selector",
+        "slug": "framework-selector",
+        "mission": "Build the framework selector layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once framework selector is documented, move into library organization so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 60,
+        "worksheet": {
+          "title": "Framework Selector Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Library Organization",
+        "slug": "library-organization",
+        "mission": "Build the library organization layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once library organization is documented, move into reusable prompt templates so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 61,
+        "worksheet": {
+          "title": "Library Organization Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Reusable Prompt Templates",
+        "slug": "reusable-prompt-templates",
+        "mission": "Build the reusable prompt templates layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once reusable prompt templates is documented, move into version control & audit so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 62,
+        "worksheet": {
+          "title": "Reusable Prompt Templates Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Version Control & Audit",
+        "slug": "version-control-and-audit",
+        "mission": "Build the version control & audit layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once version control & audit is documented, move into user guide & training rules so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 6,
+        "source_page": 63,
+        "worksheet": {
+          "title": "Version Control & Audit Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "User Guide & Training Rules",
+        "slug": "user-guide-and-training-rules",
+        "mission": "Build the user guide & training rules layer of the prompt engineering master library with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 7,
+        "source_page": 64,
+        "worksheet": {
+          "title": "User Guide & Training Rules Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Local Business Social Media System",
+    "slug": "local-business-social-media-system",
+    "outcome": "Operate local-business social media with positioning, content pillars, calendar structure, AI support, engagement",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 9,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 65,
+    "modules": [
+      {
+        "title": "Client Positioning & Voice",
+        "slug": "client-positioning-and-voice",
+        "mission": "Build the client positioning & voice layer of the local business social media system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once client positioning & voice is documented, move into three-pillar content strategy so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 66,
+        "worksheet": {
+          "title": "Client Positioning & Voice Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Three-Pillar Content Strategy",
+        "slug": "three-pillar-content-strategy",
+        "mission": "Turn ideas into repeatable publishing assets that can be measured and improved.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once three-pillar content strategy is documented, move into 30-day calendar system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 67,
+        "worksheet": {
+          "title": "Three-Pillar Content Strategy Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "30-Day Calendar System",
+        "slug": "30-day-calendar-system",
+        "mission": "Build the 30-day calendar system layer of the local business social media system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Choose the primary channel and the reader or viewer promise.",
+          "Create reusable formats for hooks, outlines, visuals, and CTAs.",
+          "Batch production so quality is reviewed before publishing.",
+          "Measure performance and retire weak topics instead of adding noise."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once 30-day calendar system is documented, move into ai caption & cta bank so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 68,
+        "worksheet": {
+          "title": "30-Day Calendar System Template",
+          "fields": [
+            {
+              "label": "Topic / asset",
+              "placeholder": "Name the topic or asset",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Audience intent",
+              "placeholder": "Describe the audience intent",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Format",
+              "placeholder": "Specify the format",
+              "field_type": "short_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "CTA / destination",
+              "placeholder": "Add the CTA or destination",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "AI Caption & CTA Bank",
+        "slug": "ai-caption-and-cta-bank",
+        "mission": "Build the ai caption & cta bank layer of the local business social media system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once ai caption & cta bank is documented, move into engagement & reputation rules so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 69,
+        "worksheet": {
+          "title": "AI Caption & CTA Bank Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Engagement & Reputation Rules",
+        "slug": "engagement-and-reputation-rules",
+        "mission": "Build the engagement & reputation rules layer of the local business social media system with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once engagement & reputation rules is documented, move into packages & reporting so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 70,
+        "worksheet": {
+          "title": "Engagement & Reputation Rules Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Packages & Reporting",
+        "slug": "packages-and-reporting",
+        "mission": "Convert value into a clear buying decision without overpromising or confusing the customer.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the audience, problem, outcome, and buying trigger.",
+          "Write the positioning statement in one sentence.",
+          "Remove claims that cannot be proven or delivered.",
+          "Translate the positioning into offer tiers, content, or outreach language."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 6,
+        "source_page": 71,
+        "worksheet": {
+          "title": "Packages & Reporting Template",
+          "fields": [
+            {
+              "label": "Tier / Offer",
+              "placeholder": "Name the offer or tier",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Core deliverables",
+              "placeholder": "List the deliverables included",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Buyer outcome",
+              "placeholder": "State the buyer-facing outcome",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Price / range",
+              "placeholder": "Add the price or range",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Boundary or risk note",
+              "placeholder": "Document boundaries, exclusions, or risk notes",
+              "field_type": "long_text",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "title": "Personal Finance and Wealth Toolkit",
+    "slug": "personal-finance-and-wealth-toolkit",
+    "outcome": "Organize financial clarity, budgeting, debt payoff, income stacking, long-term wealth habits, and compliant",
+    "design_brief": "Reader path: understand the outcome, complete the modules in sequence, document the decisions, and review the system every 60 to 90 days. Keep the language direct, evidence-aware, and free of exaggerated claims.",
+    "order_index": 10,
+    "status": "published",
+    "preview_enabled": true,
+    "source_page": 72,
+    "modules": [
+      {
+        "title": "Financial Baseline",
+        "slug": "financial-baseline",
+        "mission": "Build the financial baseline layer of the personal finance and wealth toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once financial baseline is documented, move into budget operating system so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 1,
+        "source_page": 73,
+        "worksheet": {
+          "title": "Financial Baseline Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Budget Operating System",
+        "slug": "budget-operating-system",
+        "mission": "Build the budget operating system layer of the personal finance and wealth toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once budget operating system is documented, move into debt payoff plan so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 2,
+        "source_page": 74,
+        "worksheet": {
+          "title": "Budget Operating System Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Debt Payoff Plan",
+        "slug": "debt-payoff-plan",
+        "mission": "Build the debt payoff plan layer of the personal finance and wealth toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once debt payoff plan is documented, move into income stacking plan so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 3,
+        "source_page": 75,
+        "worksheet": {
+          "title": "Debt Payoff Plan Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Income Stacking Plan",
+        "slug": "income-stacking-plan",
+        "mission": "Build the income stacking plan layer of the personal finance and wealth toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once income stacking plan is documented, move into wealth containers so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 4,
+        "source_page": 76,
+        "worksheet": {
+          "title": "Income Stacking Plan Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Wealth Containers",
+        "slug": "wealth-containers",
+        "mission": "Build the wealth containers layer of the personal finance and wealth toolkit with clear inputs, steps, and review rules.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Define the operating outcome and the owner for this module.",
+          "Collect the required inputs before making decisions.",
+          "Run the checklist in order; do not skip the constraint checks.",
+          "Record the output in the worksheet so the system can be reviewed later."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "Once wealth containers is documented, move into risk & disclaimer rules so the next layer builds on a finished decision instead of another assumption.",
+        "order_index": 5,
+        "source_page": 77,
+        "worksheet": {
+          "title": "Wealth Containers Template",
+          "fields": [
+            {
+              "label": "Item",
+              "placeholder": "Name the item or decision area",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Decision",
+              "placeholder": "Record the decision",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Example / input",
+              "placeholder": "Add supporting input, example, or context",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this item?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Status",
+              "placeholder": "Select status",
+              "field_type": "select",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default",
+              "options": [
+                "Not started",
+                "In progress",
+                "Done"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Risk & Disclaimer Rules",
+        "slug": "risk-and-disclaimer-rules",
+        "mission": "Protect the product, reader, platform, and buyer by making rules visible before execution.",
+        "lesson": "This module exists to turn a vague business activity into a visible process. Keep the inputs narrow, make the decision rules explicit, and produce one usable output before expanding the system.",
+        "steps": [
+          "Name the legal, platform, or trust risks before launch.",
+          "Write the allowed and prohibited language rules.",
+          "Add consent, disclosure, refund, and evidence requirements where needed.",
+          "Schedule a quarterly review so outdated claims are removed."
+        ],
+        "do_this": "Write the decision in plain language and attach one measurable next action.",
+        "avoid_this": "Do not add new tools, offers, or channels until the worksheet for this module is complete.",
+        "transition": "",
+        "order_index": 6,
+        "source_page": 78,
+        "worksheet": {
+          "title": "Risk & Disclaimer Rules Template",
+          "fields": [
+            {
+              "label": "Claim / rule",
+              "placeholder": "Document the claim, rule, or boundary",
+              "field_type": "short_text",
+              "order_index": 1,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Evidence required",
+              "placeholder": "List proof, source, or documentation needed",
+              "field_type": "long_text",
+              "order_index": 2,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Disclosure needed",
+              "placeholder": "Add disclosure, consent, or policy language",
+              "field_type": "long_text",
+              "order_index": 3,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Owner",
+              "placeholder": "Who owns this decision?",
+              "field_type": "short_text",
+              "order_index": 4,
+              "required": true,
+              "row_key": "default"
+            },
+            {
+              "label": "Review date",
+              "placeholder": "Select the review date",
+              "field_type": "date",
+              "order_index": 5,
+              "required": true,
+              "row_key": "default"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
