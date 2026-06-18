@@ -1,6 +1,12 @@
+import { createServerClient, type CookieOptions } from "@supabase/ssr";
 import { cookies } from "next/headers";
-import { createServerClient } from "@supabase/ssr";
 import { env } from "@/lib/env";
+
+type CookieToSet = {
+  name: string;
+  value: string;
+  options: CookieOptions;
+};
 
 export async function createSupabaseServerClient() {
   const cookieStore = await cookies();
@@ -10,9 +16,11 @@ export async function createSupabaseServerClient() {
       getAll() {
         return cookieStore.getAll();
       },
-      setAll(cookieValues) {
-        cookieValues.forEach(({ name, value, options }) => cookieStore.set(name, value, options));
-      }
-    }
+      setAll(cookieValues: CookieToSet[]) {
+        cookieValues.forEach(({ name, value, options }) => {
+          cookieStore.set(name, value, options);
+        });
+      },
+    },
   });
 }
